@@ -12,7 +12,7 @@ function App() {
   return (
     // <React.Fragment>
     <>
-      <Header />
+      <Header />   
       <Home />
       <Footer />
     </>
